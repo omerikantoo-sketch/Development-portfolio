@@ -2,18 +2,22 @@
 
 # Experience
 
-I have been a senior developer on Site Zero Alpha (213571t1’s SCPF). I led the development team, and I built on the site myself and kept developing it further. I know the group from the inside as well: I served in Epsilon-11, the Anomaly Actors and the Internal Security Department.
+I previously worked as a senior developer at Site Zero Alpha (213571t1’s SCPF), where I led the development team and worked on the site. I was also a member of Epsilon-11, Anomaly Actors and Internal Security.
 
-I have been in the SCP genre for about five to six years, and much of that time went into running things. I was Lore Director and a community moderator at SCI - POSEIDON, Anomaly Actors Director and part of the Quality Assurance Team at ATLAS, and Actor Director at Site-73 “Recon”. I have also owned an SCPF of my own with more than 50 members.
+I've been involved in the SCP genre for about 5–6 years and have held development, roleplay and command positions. A few examples:
 
-At the top end I have sat on the O5 Council of TORO’s SCPF, chaired the Ethics Committee at Project Torchwood and been Medical Services Director at SCI - Surtr. So I know SCP games from the player’s side, the staff side and the developer’s side.
+- SCI - POSEIDON: Lore Director and community moderator.
+- ATLAS: Anomaly Actors Director and Quality Assurance Team.
+- Site-73 Recon: Actor Director.
+- TORO’s SCPF: O5 Council.
+- Project Torchwood: Ethics Committee Chairman.
+- SCI - Surtr: Medical Services Director.
+- SCI - PATHOS: Scientific and Security Departments.
 
-Daxrentha has asked me to collaborate on projects. I have also held positions in Daxrentha’s own group, SCI - Pathos, including ScD and SD.
+I also ran my own SCPF with over 50 members.
 
-I’m also building my own start-up, Orbita. Orbita is a deep-tech venture developing autonomous robotic systems for space exploration, extraterrestrial resource utilization and remote industrial environments. Its mission is to enable machines to operate, maintain and repair themselves with minimal human intervention, reducing dependence on external maintenance and supply chains.
+## Outside Roblox
 
-The company combines robotics, artificial intelligence, mechanical engineering, materials science and in-situ resource utilization (ISRU). Its research and development encompasses autonomous component replacement, functional repair verification, local manufacturing, resource processing and self-sustaining industrial infrastructure, with applications both on Earth and beyond.
+I'm working on Orbita, a robotics startup focused on autonomous maintenance and repair. My work includes software, engineering design and early physical prototyping.
 
-As founder, I lead the company's technological development, research programmes, physical prototyping, business strategy, fundraising and international partnership development. Orbita is currently progressing from computational research and engineering design towards physical experimentation and prototype validation, with the long-term objective of enabling autonomous industrial operations beyond Earth.
-
-I have done independent research in astrophysics, cosmology, biology and chemistry, and I have been a speaker at TEDx.
+Roblox development is a separate interest. I've been in the SCP community for years and enjoy working on games with other people. I'm particularly interested in programming and modelling. I would rather contribute to a project I enjoy than just work on my own prototypes all the time.

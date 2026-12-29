@@ -4,7 +4,7 @@
 
 ## Film
 
-I also make short films in Blender. SA-AV-017 is two and a half minutes long and shot like an old camcorder tape. The voices are from ElevenLabs.
+SA-AV-017 is a short SCP film made in Blender, styled as old camcorder footage. It runs for about two and a half minutes. The voices use ElevenLabs.
 
 | ![Still from SA-AV-017.](../assets/film/sa-av-017-still-1.jpg) | ![A later still from the same tape.](../assets/film/sa-av-017-still-2.jpg) |
 | --- | --- |
@@ -14,6 +14,4 @@ I also make short films in Blender. SA-AV-017 is two and a half minutes long and
 
 ## Sound and voice
 
-I also do sound design, and my background for it is music. I have been singing my whole life, and I sang as a soloist at the Finnish National Opera for about four years.
-
-I bring that ear to sound design: balance, timing, and how a room changes a voice.
+I have a background in classical singing and have performed in opera productions and concerts, including at the Finnish National Opera. I also work on sound design for my projects.

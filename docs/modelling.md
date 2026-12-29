@@ -2,13 +2,13 @@
 
 # 3D modelling
 
-These models are built in Blender.
+A selection of Blender models and renders, including characters and props.
 
 ## The Understudy and the Sounder
 
-**The Understudy** is a theatre mannequin, 1.7 m tall, in worn paint. Its face is split down the middle and opens on hinges. Inside is a grieving face, and inside that a gilded one that sings.
+**The Understudy:** a 1.7 m theatre mannequin with three separate faces. The outer face is split into hinged sections, and the inner faces are nested inside.
 
-**The Sounder** is a blind creature from the salt mine, 2.5 m tall, with its eyes sealed under salt crystals. It finds its way by knocking on the rock.
+**The Sounder:** a 2.5 m creature from Site Halite, with salt crystals covering its eyes.
 
 | ![The Understudy. Blender render.](../assets/models/understudy.jpg) | ![The Sounder. Blender render.](../assets/models/sounder.jpg) |
 | --- | --- |
@@ -19,7 +19,7 @@ These models are built in Blender.
 
 *The three faces of the Understudy, opening one after the other.*
 
-Both are full-detail models rendered in Cycles. The Sounder has about 1.55 million triangles, and nearly half of them are salt crystals. The Understudy has about 1.72 million.
+These are detailed Blender renders, not models ready to import into Roblox. Both would need to be simplified considerably before they could be used in a game.
 
 ## Three props
 

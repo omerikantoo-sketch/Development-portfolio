@@ -6,16 +6,20 @@
   <img src="assets/models/understudy.jpg" width="560" alt="The Understudy. Blender render.">
 </p>
 
-I make Roblox games with a lot going on under the surface. Sites where the staff have jobs and commutes, containment that fails when nobody does the rounds, and planets you can fly down to. Most of my work is SCP or science fiction.
+I've been involved in SCP communities for about 5–6 years. I mainly work with Roblox Studio and Blender, making gameplay systems, NPCs, models and environments.
+
+Roblox is a hobby for me, separate from my work on Orbita. I like working on SCP games because I enjoy both the development and the roleplay side of the genre.
+
+Here are some of my projects and experiments, with screenshots and a short explanation of each. The game source code is not included.
 
 ## Projects
 
 | Project | What it is | Mechanics |
 | --- | --- | --- |
-| [**Site Halite**](docs/site-halite.md) | Original SCP-style horror level in an old salt mine | Medical system, power grid, hunting AI, level design |
+| [**Site Halite**](docs/site-halite.md) | SCP horror project set in a salt mine | Medical system, power grid, hunting AI, level design |
 | [**APOGE**](docs/apoge.md) | SCP roleplay set in APOGE, a 1962 aerospace and containment installation in the Idaho desert | NPC simulation, site security, level design |
 | [**Site-114**](docs/site-114.md) | SCP game about running a containment site, set in the 1960s | Containment, research, clearance, modelling |
-| [**Project Meridian**](docs/meridian.md) | Space MMORPG with planets at real size | Planet generation, flight, multiplayer, environments |
+| [**Project Meridian**](docs/meridian.md) | Space MMO prototype with planetary terrain | Planet generation, flight, multiplayer, environments |
 
 Also here: [3D modelling](docs/modelling.md), [film and sound](docs/film-and-sound.md) and [experience](docs/experience.md).
 
