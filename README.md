@@ -2,7 +2,9 @@
 
 **Discord:** olkku447 · **Roblox:** Olkku4477
 
-![The main cavern in Site Halite, with the flooded pit and the gallery above it.](assets/site-halite/cavern.jpg)
+<p align="center">
+  <img src="assets/models/understudy.jpg" width="560" alt="The Understudy. Blender render.">
+</p>
 
 I make Roblox games with a lot going on under the surface. Sites where the staff have jobs and commutes, containment that fails when nobody does the rounds, and planets you can fly down to. Most of my work is SCP or science fiction.
 
@@ -24,9 +26,9 @@ Also here: [3D modelling](docs/modelling.md), [film and sound](docs/film-and-sou
 | ![The breaker wall in Site Halite](assets/site-halite/breaker-wall.jpg) | ![Light containment in APOGE](assets/apoge/light-containment.jpg) |
 | ![Command bridge of a carrier in Project Meridian](assets/meridian/carrier-bridge.jpg) | ![Generated terrain under two suns in Project Meridian](assets/meridian/two-suns.jpg) |
 
-| ![The Understudy, Blender render](assets/models/understudy.jpg) | ![The Sounder, Blender render](assets/models/sounder.jpg) |
+| ![The innermost face of the Understudy, Blender render](assets/models/understudy-face-3.jpg) | ![The Sounder, Blender render](assets/models/sounder.jpg) |
 | --- | --- |
-| The Understudy. Blender render. | The Sounder. Blender render. |
+| The innermost face of the Understudy. Blender render. | The Sounder. Blender render. |
 
 ## Credits
 
