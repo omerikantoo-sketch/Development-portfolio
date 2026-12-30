@@ -29,11 +29,19 @@ Also here: [3D modelling](docs/modelling.md), [film and sound](docs/film-and-sou
 
 *Starfighter. Blender render.*
 
+![Speeder. Blender render.](assets/models/speeder.jpg)
+
+*Speeder. Blender render.*
+
 <p align="center">
   <img src="assets/models/diver.jpg" width="560" alt="Diver. Blender render.">
 </p>
 
 <p align="center"><em>Diver. Blender render.</em></p>
+
+| <img src="assets/models/alien.jpg" width="420" alt="Alien. Blender render."> | <img src="assets/models/loom.jpg" width="420" alt="Loom. Blender render."> |
+| --- | --- |
+| Alien. Blender render. | Loom. Blender render. |
 
 | | |
 | --- | --- |

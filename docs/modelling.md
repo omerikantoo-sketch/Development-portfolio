@@ -29,13 +29,45 @@ These are detailed Blender renders, not models ready to import into Roblox. Both
 
 *Starfighter. Blender render.*
 
+## Speeder
+
+![Speeder. Blender render.](../assets/models/speeder.jpg)
+
+![Speeder. Blender render.](../assets/models/speeder-left.jpg)
+
+| ![Speeder, close-up](../assets/models/speeder-engine.jpg) | ![Speeder, close-up](../assets/models/speeder-cockpit.jpg) |
+| --- | --- |
+
+*Speeder. Blender render.*
+
 ## Diver
 
 <p align="center">
   <img src="../assets/models/diver.jpg" width="560" alt="Diver. Blender render.">
 </p>
 
+| ![Diver, close-up](../assets/models/diver-window.jpg) | ![Diver, close-up](../assets/models/diver-chest.jpg) | ![Diver, close-up](../assets/models/diver-hand.jpg) |
+| --- | --- | --- |
+
 <p align="center"><em>Diver. Blender render.</em></p>
+
+## Alien
+
+<p align="center">
+  <img src="../assets/models/alien.jpg" width="560" alt="Alien. Blender render.">
+</p>
+
+| ![Alien, close-up](../assets/models/alien-face.jpg) | ![Alien, close-up](../assets/models/alien-bust.jpg) | ![Alien, close-up](../assets/models/alien-belt.jpg) |
+| --- | --- | --- |
+
+<p align="center"><em>Alien. Blender render.</em></p>
+
+## Loom
+
+| ![Loom. Blender render.](../assets/models/loom.jpg) | ![Loom, close-up](../assets/models/loom-faces.jpg) |
+| --- | --- |
+
+<p align="center"><em>Loom. Blender render.</em></p>
 
 ## Three props
 
@@ -50,6 +82,12 @@ These are detailed Blender renders, not models ready to import into Roblox. Both
 | ![Stage footlight with a shell reflector.](../assets/models/footlight.jpg) | ![Breaker cabinet. Every breaker inside is wired.](../assets/models/breaker-cabinet.jpg) |
 | --- | --- |
 | Stage footlight with a shell reflector. | Breaker cabinet. Every breaker inside is wired. |
+
+## More props
+
+| ![Transport case. Blender render.](../assets/models/transport-case.jpg) | ![Field radio. Blender render.](../assets/models/field-radio.jpg) | ![Operating lamp. Blender render.](../assets/models/operating-lamp.jpg) |
+| --- | --- | --- |
+| Transport case. Blender render. | Field radio. Blender render. | Operating lamp. Blender render. |
 
 ## Props from Project Meridian
 
