@@ -35,6 +35,6 @@ The ship environments include hangars, bridges and other interiors.
 
 *Command bridge of a carrier*
 
-| ![The city planet Vesper from above.](../assets/meridian/vesper.jpg) | ![Armoury](../assets/meridian/armoury.jpg) |
-| --- | --- |
-| The city planet Vesper from above. | Armoury |
+![Armoury](../assets/meridian/armoury.jpg)
+
+*Armoury*
