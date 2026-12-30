@@ -29,6 +29,10 @@ These are detailed Blender renders, not models ready to import into Roblox. Both
 
 *The Gannet in its hangar. Blender render.*
 
+![The Gannet from behind, with the engine showing.](../assets/models/gannet-rear.jpg)
+
+*The Gannet from behind, with the engine showing. Blender render.*
+
 ## Three props
 
 ![Recorder with a leather strap. Blender render.](../assets/models/tape-recorder.jpg)
