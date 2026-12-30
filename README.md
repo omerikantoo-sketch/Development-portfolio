@@ -25,6 +25,10 @@ Also here: [3D modelling](docs/modelling.md), [film and sound](docs/film-and-sou
 
 ## Gallery
 
+![The Gannet, a dive fighter for Project Meridian. Blender render.](assets/models/gannet.jpg)
+
+*The Gannet, a dive fighter for Project Meridian. Blender render.*
+
 | | |
 | --- | --- |
 | ![The breaker wall in Site Halite](assets/site-halite/breaker-wall.jpg) | ![Light containment in APOGE](assets/apoge/light-containment.jpg) |

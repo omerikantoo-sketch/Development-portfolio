@@ -21,6 +21,14 @@ A selection of Blender models and renders, including characters and props.
 
 These are detailed Blender renders, not models ready to import into Roblox. Both would need to be simplified considerably before they could be used in a game.
 
+## The Gannet
+
+**The Gannet:** a short, heavy dive fighter for Project Meridian.
+
+![The Gannet, a dive fighter for Project Meridian. Blender render.](../assets/models/gannet.jpg)
+
+*The Gannet in its hangar. Blender render.*
+
 ## Three props
 
 ![Recorder with a leather strap. Blender render.](../assets/models/tape-recorder.jpg)
