@@ -21,17 +21,21 @@ A selection of Blender models and renders, including characters and props.
 
 These are detailed Blender renders, not models ready to import into Roblox. Both would need to be simplified considerably before they could be used in a game.
 
-## The Gannet
+## Starfighter
 
-**The Gannet:** a short, heavy dive fighter for Project Meridian.
+![Starfighter. Blender render.](../assets/models/gannet.jpg)
 
-![The Gannet, a dive fighter for Project Meridian. Blender render.](../assets/models/gannet.jpg)
+![Starfighter. Blender render.](../assets/models/gannet-rear.jpg)
 
-*The Gannet in its hangar. Blender render.*
+*Starfighter. Blender render.*
 
-![The Gannet from behind, with the engine showing.](../assets/models/gannet-rear.jpg)
+## Diver
 
-*The Gannet from behind, with the engine showing. Blender render.*
+<p align="center">
+  <img src="../assets/models/diver.jpg" width="560" alt="Diver. Blender render.">
+</p>
+
+<p align="center"><em>Diver. Blender render.</em></p>
 
 ## Three props
 

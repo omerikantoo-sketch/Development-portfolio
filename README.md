@@ -25,9 +25,15 @@ Also here: [3D modelling](docs/modelling.md), [film and sound](docs/film-and-sou
 
 ## Gallery
 
-![The Gannet, a dive fighter for Project Meridian. Blender render.](assets/models/gannet.jpg)
+![Starfighter. Blender render.](assets/models/gannet.jpg)
 
-*The Gannet, a dive fighter for Project Meridian. Blender render.*
+*Starfighter. Blender render.*
+
+<p align="center">
+  <img src="assets/models/diver.jpg" width="560" alt="Diver. Blender render.">
+</p>
+
+<p align="center"><em>Diver. Blender render.</em></p>
 
 | | |
 | --- | --- |
